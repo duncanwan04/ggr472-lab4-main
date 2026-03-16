@@ -1,6 +1,7 @@
 # GGR472 Lab 4: Incorporating GIS analysis into web maps using Turf.js
  
-This repository contains the starter code required to complete Lab 4. The lab is designed to help you learn how to perform spatial analysis and visualize outputs using the [Turf.js](https://turfjs.org/) and [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/api/) libraries.
+## Overview
+This project visualizes collisions involving cyclists and pedestrians data in Toronto. The map uses Turf.js to perform spatial analysis. Collision points are aggregated into hexagons and displayed using a color gradient that represents the number of collisions per hexagon.
 
 
 ## Repository Contents
@@ -11,13 +12,15 @@ This repository contains the starter code required to complete Lab 4. The lab is
 - `script.js`: JavaScript file template to be updated to include code that creates and visualizes and hexgrid map based on the collision data
    
 
-## Getting started
+## Map Features
+- Collision points aggregated into hexagons
+- Color gradient representing collision density
+- Pop-up displaying collision counts for each hexagon
+- Toggle to hide hexagons with zero collisions
+- Toggle displaying top five hexagons with the highest collision counts
+- Legend 
 
-To get started with the lab:
-
-1. Download this repository to your local machine
-2. Update the public access token and basemap in `script.js`
-3. Open `index.html` in a web browser to view the map
-4. Create a new online repository containing your own files
-2. Work through the `instructions/GGR472_Lab4` instructions document to incrementally develop the `script.js` file
-
+## Data Source
+Motor Vehicle Collisions Involving Killed or Seriously Injured Persons 
+Source: City of Toronto Open Data Portal.
+Link: https://open.toronto.ca/dataset/motor-vehicle-collisions-involving-killed-or-seriously-injured-persons/
